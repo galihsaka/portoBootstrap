@@ -1,0 +1,24 @@
+.profile{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+}
+.profileImage{
+    width: 200px;
+}
+.biodata{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    background-color: blue;
+    color: white;
+}
+.certificate{
+    padding-top: 30px;
+    padding-bottom: 20px;
+    background-color: white;
+    color: blue;
+}
